@@ -12,11 +12,14 @@ export function Layout() {
           <span>RilyGo Admin</span>
         </div>
         <nav>
+          <NavLink to="/" end className={({ isActive }) => (isActive ? 'active' : '')}>
+            Tableau de bord
+          </NavLink>
+          <NavLink to="/clients" className={({ isActive }) => (isActive ? 'active' : '')}>
+            Clients
+          </NavLink>
           <NavLink to="/garages" className={({ isActive }) => (isActive ? 'active' : '')}>
             Garages
-          </NavLink>
-          <NavLink to="/documents" className={({ isActive }) => (isActive ? 'active' : '')}>
-            Documents
           </NavLink>
           <NavLink to="/categories" className={({ isActive }) => (isActive ? 'active' : '')}>
             Catégories

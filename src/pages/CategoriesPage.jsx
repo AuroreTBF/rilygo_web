@@ -69,7 +69,7 @@ export function CategoriesPage() {
       await apiClient.delete(`/categories/${id}`);
       load();
     } catch (err) {
-      alert('Échec de la suppression.');
+      alert(err.response?.data?.message ?? 'Échec de la suppression.');
     }
   }
 

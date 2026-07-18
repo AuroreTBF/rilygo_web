@@ -9,7 +9,7 @@ export function LoginPage() {
   const [submitting, setSubmitting] = useState(false);
 
   if (firebaseUser) {
-    return <Navigate to="/garages" replace />;
+    return <Navigate to="/" replace />;
   }
 
   async function handleSubmit(e) {

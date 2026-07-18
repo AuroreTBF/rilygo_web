@@ -20,3 +20,4 @@ If you are developing a production application, we recommend using TypeScript wi
 
 admin1@rilygo.com
 RilyGoAdmin2026!
++212612345678

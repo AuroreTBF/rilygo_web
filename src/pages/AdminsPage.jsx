@@ -51,7 +51,7 @@ export function AdminsPage() {
       await apiClient.patch(`/admins/${id}/deactivate`);
       load();
     } catch (err) {
-      alert('Échec de la désactivation.');
+      alert(err.response?.data?.message ?? 'Échec de la désactivation.');
     }
   }
 
@@ -61,7 +61,7 @@ export function AdminsPage() {
       await apiClient.delete(`/admins/${id}`);
       load();
     } catch (err) {
-      alert('Échec de la suppression.');
+      alert(err.response?.data?.message ?? 'Échec de la suppression.');
     }
   }
 
